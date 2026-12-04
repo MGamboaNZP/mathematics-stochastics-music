@@ -1,0 +1,9 @@
+Package: stochasticmusic
+Type: Package
+Title: Mathematics, Stochastics and Music
+Version: 0.2.0
+Author: Maria Gamboa Perez
+Maintainer: Maria Gamboa Perez <mgamboa@ucm.es>
+Description: Stochastic simulation tools for algorithmic melody and rhythm generation, MIDI export, audio playback, and statistical analysis.
+License: MIT
+Encoding: UTF-8
