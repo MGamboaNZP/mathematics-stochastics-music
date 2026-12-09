@@ -1,12 +1,10 @@
-
 cff-version: 1.2.0
-message: "If you use this project, please cite the specific version using its version-specific DOI. To cite the project as a whole, use the concept DOI."
-title: "Mathematics, Stochastics & Music"
-version: "1.0.0"
-date-released: "2026-11-19"
+message: "If you use this project, please cite it using the metadata from this file."
+title: "Stochastic Models for Algorithmic Music Composition"
+version: "2.0.0"
+date-released: "2026-12-09"
 type: software
-doi: "10.5281/zenodo.24368449"
-
+doi: "10.5281/zenodo.24368448"
 
 authors:
   - family-names: "Gamboa Pérez"
@@ -31,6 +29,8 @@ keywords:
 
 repository-code: "https://github.com/MGamboaNZP/mathematics-stochastics-music"
 url: "https://github.com/MGamboaNZP/mathematics-stochastics-music"
+license: "MIT"
+
 identifiers:
   - type: doi
     value: "10.5281/zenodo.24368448"
