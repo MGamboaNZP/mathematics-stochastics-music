@@ -1,6 +1,6 @@
 Package: stochasticmusic
 Type: Package
-Title: Mathematics, Stochastics and Music
+Title: Stochastic Models for Algorithmic Music Composition
 Version: 0.2.0
 Author: Maria Gamboa Perez
 Maintainer: Maria Gamboa Perez <mgamboa@ucm.es>
