@@ -12,7 +12,8 @@ Through computational experiments, generative algorithms and interactive applica
 
 Universidad Complutense de Madrid (UCM)
 
-ORCID: [0000-0003-1184-1115](https://orcid.org/0000-0003-1184-1115)
+- ORCID: [0000-0003-1184-1115](https://orcid.org/0000-0003-1184-1115)
+- UCM Research Portal: [Producción Científica UCM](https://produccioncientifica.ucm.es/investigadores/187919/detalle)
 
 ## Workshops
 
